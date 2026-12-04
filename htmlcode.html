@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <title>Auto World-Vehicle Information</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>AutoWorld</h1>
+            <p>Explore the World of Vehicles</p>
+        </header>
+        
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#vehicles">Vehicles</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        
+        <section id="home" class="hero">
+            <h2>Welcome to AutoWorld</h2>
+            <p>
+                Discover cars and bikes with their specifications,
+                brands, fuel types and prices.
+            </p>
+
+            <a href="#vehicles" class="hero-button">
+                Explore Vehicles
+            </a>
+        </section>
+
+        <section id="vehicles">
+
+            <h2>Our Vehicles</h2>
+            <form id="searchForm">
+
+                <input type="text" id="searchInput" placeholder="Search by vehicle name, brand or type">
+
+                <button type="submit">Search</button>
+
+                <button type="button" id="showAll"> Show All </button>
+
+            </form>
+
+            <p id="resultCount"></p>
+
+            <div id="vehicleContainer" class="vehicle-container"></div>
+
+        </section>
+
+         <section id="about">
+
+            <h2>About AutoWorld</h2>
+            <p>
+                AutoWorld is a vehicle information website that provides
+                information about different cars and bikes.
+                Users can explore vehicle specifications, brands,
+                fuel types and prices in one place.
+            </p>
+
+        </section>
+
+        <section id="contact">
+
+        <h2>Contact Us</h2>
+        <p>Email: autoworld@gmail.com</p>
+        <p>Website: www.autoworld.com</p>
+        <p>Phone:9629762881</p>
+
+        </section>
+
+        <footer>
+    
+            <p> &copy 2026 AutoWorld. All Rights Reserved. </p>
+        
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
